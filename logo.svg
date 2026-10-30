@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- top row: two boxes -->
+    <rect x="76" y="80" width="180" height="168" rx="6"/>
+    <rect x="256" y="80" width="180" height="168" rx="6"/>
+    <!-- bottom box -->
+    <rect x="166" y="248" width="180" height="184" rx="6"/>
+    <!-- up chevrons -->
+    <polyline points="128,186 166,146 204,186"/>
+    <polyline points="308,186 346,146 384,186"/>
+    <!-- down chevron -->
+    <polyline points="218,316 256,356 294,316"/>
+  </g>
+</svg>

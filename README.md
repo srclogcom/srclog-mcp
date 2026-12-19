@@ -1,6 +1,8 @@
 <p align="center"><img src="logo.png" width="96" alt="SrcLog"></p>
 
 # SrcLog MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-srclogcom-srclog-mcp-0a51f925/badge.svg)](https://www.tensorblock.co/mcp/servers/github-srclogcom-srclog-mcp-0a51f925)
+
 
 Search and inspect open-source GitHub repositories, curated topics and developer rankings from [SrcLog.com](https://srclog.com) — straight from Claude, ChatGPT, Cursor, VS Code and any other MCP client.
 
